@@ -1,0 +1,5 @@
+- http://angularjs.org/
+- http://twitter.github.com/bootstrap/
+- http://pivotal.github.com/jasmine/
+- http://documentcloud.github.com/backbone/
+- http://mbostock.github.com/d3/

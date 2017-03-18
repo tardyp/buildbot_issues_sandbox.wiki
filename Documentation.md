@@ -1,0 +1,1 @@
+Buildbot's documentation is hosted on github: see the user manual for the [[current release], or for [http://docs.buildbot.net/ other versions].  Also see [wiki:Support the Support page|http://docs.buildbot.net/current/index.html]] for other ways to get help with Buildbot.
