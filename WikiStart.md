@@ -1,4 +1,3 @@
-```div style="margin-right:3em;float:left;"
 # Explore
 * [[ScreenShots]]
 * [[SuccessStories]]
@@ -27,9 +26,7 @@
 * [[Weekly Meetings|Meetings]]
 * [[Site Status|http://status.buildbot.net]]
 
-```
 
-```div style="margin-right:3em;"
 # Welcome to Buildbot!
 
 Buildbot is a continuous integration system designed to automate the build/test cycle. By automatically rebuilding and testing the tree each time something has changed, build problems are pinpointed quickly, before other developers are inconvenienced by the failure. [[read more...|AboutBuildbot]]
@@ -65,7 +62,3 @@ Buildbot is a continuous integration system designed to automate the build/test 
    * Current Worker: [[buildbot-worker-0.9.4.tar.gz|https://pypi.python.org/pypi?:action=display&name=buildbot-worker&version=0.9.4]]
    * [[more downloads..|DownloadInstall]]
 }}}
-
-```html
-<br style="clear:both"/>
-```
